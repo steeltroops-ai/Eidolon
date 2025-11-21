@@ -129,10 +129,13 @@ cp .env.example .env
 Then edit `.env` and add your Gemini API key:
 
 ```
-GEMINI_API_KEY=your_api_key_here
+NEXT_PUBLIC_GEMINI_API_KEY=your_api_key_here
 ```
 
-**Important:** Never commit your `.env` file to version control. It's already included in `.gitignore`.
+**Important:** 
+- Never commit your `.env` file to version control. It's already included in `.gitignore`.
+- The `NEXT_PUBLIC_` prefix is required for Next.js to expose the variable to client-side code.
+- Get your API key from [Google AI Studio](https://makersuite.google.com/app/apikey).
 
 ### Development
 

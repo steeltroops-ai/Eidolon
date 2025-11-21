@@ -5,8 +5,10 @@
 
 /**
  * API Configuration
+ * Note: In Next.js, environment variables must be prefixed with NEXT_PUBLIC_ to be accessible in client-side code
+ * For server-side only, use process.env.VARIABLE_NAME
  */
-const API_KEY = ""; // API Key injected by environment
+const API_KEY = process.env.NEXT_PUBLIC_GEMINI_API_KEY || "";
 const API_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent";
 
 /**
